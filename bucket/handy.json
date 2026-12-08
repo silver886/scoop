@@ -1,6 +1,6 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "0.10.2",
+   "version": "0.10.3",
    "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
    "homepage": "https://github.com/cjpais/Handy",
    "license": {
@@ -9,12 +9,12 @@
    },
    "architecture": {
       "64bit": {
-         "url": "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_x64_en-US.msi",
-         "hash": "7f42865ed359836a185ec4eabbea339bb7a54dcb1332ce6558e3781ce9927b29"
+         "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64_en-US.msi",
+         "hash": "a030286c3dada543efcb8f311f13bdf55e97b8768576e9b83dab878dd6778310"
       },
       "arm64": {
-         "url": "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_arm64_en-US.msi",
-         "hash": "bfa66289ff8572c0d4eceb7c83c783fb074fe0f5f97fdd0e9a9aa4f756eec3dd"
+         "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_arm64_en-US.msi",
+         "hash": "1687540892cbe69abf10dba2964e66ef849561d7bbcdab02eff85d8c330448f4"
       }
    },
    "extract_dir": "PFiles/Handy",
