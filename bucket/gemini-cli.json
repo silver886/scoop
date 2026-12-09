@@ -1,6 +1,6 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "0.72.1",
+   "version": "0.73.0",
    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
    "homepage": "https://github.com/google-gemini/gemini-cli",
    "license": {
@@ -11,8 +11,8 @@
       "Node.js (Long Term Support)": "main/nodejs-lts",
       "Node.js": "main/nodejs"
    },
-   "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.72.1/gemini-cli-bundle.zip",
-   "hash": "e63faaa417d43660f58202e9c298ad86c25bb221e38fbb90f208e1dedb131361",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/download/v0.73.0/gemini-cli-bundle.zip",
+   "hash": "e938d0f8867f18a0a04597252dc7cc65d3a1ee784d5e243605a21223ca147d16",
    "pre_install": [
       "if (where.exe /q node || $true) {",
       "   abort 'Node.js should be installed'",
