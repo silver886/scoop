@@ -1,6 +1,6 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "0.174.0",
+   "version": "0.175.0",
    "description": "A coding agent from OpenAI that runs locally on your computer.",
    "homepage": "https://github.com/openai/codex",
    "license": {
@@ -9,13 +9,13 @@
    },
    "architecture": {
       "64bit": {
-         "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.174.0-win32-x64.tgz",
-         "hash": "sha1:2f170ffa49f97cab598a7f734acfa9a57f862c65",
+         "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.175.0-win32-x64.tgz",
+         "hash": "sha1:5ccc3ef85f49568b682330a29aab4b0e39d800ae",
          "extract_dir": "package\\vendor\\x86_64-pc-windows-msvc"
       },
       "arm64": {
-         "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.174.0-win32-arm64.tgz",
-         "hash": "sha1:67a715190c3f565f3f1d867b40a20cb2c175bd43",
+         "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.175.0-win32-arm64.tgz",
+         "hash": "sha1:81bf4a1e2aba6b72d8740b2bd1a413251b426ec7",
          "extract_dir": "package\\vendor\\aarch64-pc-windows-msvc"
       }
    },
