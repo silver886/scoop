@@ -1,6 +1,6 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "2.1.337",
+   "version": "2.1.341",
    "description": "An agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands.",
    "homepage": "https://github.com/anthropics/claude-code",
    "license": {
@@ -9,12 +9,12 @@
    },
    "architecture": {
       "64bit": {
-         "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-x64/-/claude-code-win32-x64-2.1.337.tgz",
-         "hash": "sha1:2d90cbc1563bc70ba1e8c854c243cf3d643852c8"
+         "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-x64/-/claude-code-win32-x64-2.1.341.tgz",
+         "hash": "sha1:d03fc6ab9f864362d486edbce8e47dbeed4e7cf3"
       },
       "arm64": {
-         "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-arm64/-/claude-code-win32-arm64-2.1.337.tgz",
-         "hash": "sha1:fdd4691059ee9bfe254382351f5e72b76235195c"
+         "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-arm64/-/claude-code-win32-arm64-2.1.341.tgz",
+         "hash": "sha1:3f8120c0086dd6dd130f33d99c4dbebd5ac1f6f4"
       }
    },
    "extract_dir": "package",
