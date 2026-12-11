@@ -1,11 +1,11 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "7.1.5",
+   "version": "7.1.7",
    "description": "The first messaging network operating without user identifiers of any kind - 100% private by design!",
    "homepage": "https://simplex.chat/",
    "license": "AGPL-3.0",
-   "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-windows-x86_64.msi#/dl.msi",
-   "hash": "8a05b66924a6eaa425a0ea3920a4e4d0d7028bb2ed29e2cb009dfd2a6308849a",
+   "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-desktop-windows-x86_64.msi#/dl.msi",
+   "hash": "d5b7517120522af7d742ccab051a06cb7f1dd0b3e657f024c339ed6bd984b995",
    "extract_dir": "SimpleX",
    "shortcuts": [
       [

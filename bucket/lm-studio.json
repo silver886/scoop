@@ -1,13 +1,13 @@
 {
    "$schema": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
-   "version": "0.4.30-2",
+   "version": "0.4.31-1",
    "description": "Run local LLMs like gpt-oss, Qwen3, Gemma3, DeepSeek and many more on your computer, privately and for free.",
    "homepage": "https://lmstudio.ai",
    "license": "MIT",
    "architecture": {
       "64bit": {
-         "url": "https://installers.lmstudio.ai/win32/x64/0.4.30-2/LM-Studio-0.4.30-2-x64.exe#/dl.exe",
-         "hash": "efecb2fdda3caf1d54176af498181b4b84331c2e1e7a01201d2d3712cab4191c",
+         "url": "https://installers.lmstudio.ai/win32/x64/0.4.31-1/LM-Studio-0.4.31-1-x64.exe#/dl.exe",
+         "hash": "89b684c3b09154598345b79af3460b91f298a7d3dcb29c149c7e65500df087e4",
          "installer": {
             "script": [
                "Expand-7zipArchive -Path \"$dir\\dl.exe\" -DestinationPath \"$dir\\_tmp\" -Removal",
