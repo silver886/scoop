@@ -22,7 +22,7 @@
    "autoupdate": {
       "architecture": {
          "64bit": {
-            "url": "https://github.com/balena-io/etcher/releases/download/v$version/balenaEtcher-win32-x64-$version.zip"
+            "url": "https://github.com/balena-io/etcher/releases/download/v$version/Etcher-win32-x64-$version.zip"
          }
       }
    }
